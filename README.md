@@ -1,5 +1,5 @@
 <h1 align="left">
-  <img src="https://raw.githubusercontent.com/labtecnologia/labtecnologia/main/Logo-LAB-4%202.png" width="200" alt="LAB Tecnologia e Inovação Logo" /><br>
+  <img src="https://raw.githubusercontent.com/labtecnologia/labtecnologia/main/lab-email.png" width="200" alt="LAB Tecnologia e Inovação Logo" /><br>
   LAB Tecnologia e Inovação
 </h1>
 
